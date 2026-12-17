@@ -1,0 +1,9 @@
+測定ID: G-SXPTJ0D324
+quiz_type: karimen
+mode: exam / study
+quiz_start: 50問開始
+quiz_complete: 採点時（時間切れ含む）
+quiz_pass: 45点以上
+復習は計測対象外。中止は完了に含めない。
+公開後にリアルタイムまたはDebugViewで受信確認。
+合格率はmode=examで絞り、quiz_passイベント数 / quiz_completeイベント数。平均得点はquiz_completeのみ。
