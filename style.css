@@ -98,3 +98,69 @@ main.quiz-active {
     font-size: 28px;
   }
 }
+/* 学習モードの表示改善 */
+
+main.quiz-active {
+  max-height: 740px;
+}
+
+.quiz-feedback {
+  margin: 16px 0;
+  padding: 16px;
+  border-radius: 10px;
+  background: #edf7ef;
+  border-left: 5px solid #23804a;
+}
+
+.quiz-feedback:has(.bad) {
+  background: #fff0f0;
+  border-left-color: #c53030;
+}
+
+.quiz-feedback h3 {
+  margin: 0 0 10px;
+  font-size: 22px;
+}
+
+.quiz-feedback p {
+  margin: 0;
+  line-height: 1.8;
+}
+
+.quiz-feedback p::before {
+  content: "解説";
+  display: block;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+.quiz-controls .choices button.selected:disabled {
+  background: #003366;
+  color: #ffffff;
+  opacity: 1;
+}
+
+.quiz-controls .nav button:only-child:not(:disabled) {
+  background: #003366;
+  color: #ffffff;
+  border-color: #003366;
+}
+
+@media (max-width: 600px) {
+  main.quiz-active {
+    max-height: 680px;
+  }
+
+  .quiz-feedback {
+    margin: 12px 0;
+    padding: 12px;
+  }
+
+  .quiz-feedback h3 {
+    font-size: 20px;
+  }
+
+  .quiz-feedback p {
+    font-size: 16px;
+  }
+}
