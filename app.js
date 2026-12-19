@@ -267,10 +267,15 @@ function result(timeout=false){
  for(const {q,i} of wrong){
   const box=add('section',undefined,'review');
   add('h3',`第${i+1}問　正解：${q.a?'○':'×'}`,'good',box);
-  add('p',`あなたの解答：${answers[i]===null?'未解答':answers[i]?'○':'×'}`,'bad',box);
-  add('p',q.q,undefined,box);
+  add('p',`あなたの解答：${answers[i]===null?'未解答':answers[i]?'○':'×'}`,answers[i]===null?'review-answer review-unanswered':'review-answer bad',box);
+
+  const question=add('p',undefined,'review-text review-question',box);
+  add('span','Q','review-label',question);
+  add('span',q.q,'review-copy',question);
   picture(q,box);
-  add('p',q.e,undefined,box);
+  const explanation=add('p',undefined,'review-text review-explanation',box);
+  add('span','A','review-label',explanation);
+  add('span',q.e,'review-copy',explanation);
  }
 
  if(wrong.length){
