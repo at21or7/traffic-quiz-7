@@ -266,8 +266,8 @@ function result(timeout=false){
 
  for(const {q,i} of wrong){
   const box=add('section',undefined,'review');
-  add('h3',`第${i+1}問　正解：${q.a?'○':'×'}`,undefined,box);
-  add('p',`あなたの解答：${answers[i]===null?'未解答':answers[i]?'○':'×'}`,undefined,box);
+  add('h3',`第${i+1}問　正解：${q.a?'○':'×'}`,'good',box);
+  add('p',`あなたの解答：${answers[i]===null?'未解答':answers[i]?'○':'×'}`,'bad',box);
   add('p',q.q,undefined,box);
   picture(q,box);
   add('p',q.e,undefined,box);

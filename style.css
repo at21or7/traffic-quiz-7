@@ -209,3 +209,22 @@ main.quiz-active {
     overflow-anchor: none;
   }
 }
+
+/* 結果・解説ページの標識画像（試験中の画像には影響しない） */
+.review img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: min(100%, 240px);
+  max-height: 200px;
+  object-fit: contain;
+  margin: 12px auto;
+}
+
+@media (max-width: 600px) {
+  .review img {
+    max-width: min(100%, 220px);
+    max-height: 170px;
+    margin: 10px auto;
+  }
+}
